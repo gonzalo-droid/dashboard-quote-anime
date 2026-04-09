@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "quote": "Si mueres, no puedo perdonarte. Y si yo muero, tampoco podrás perdonarme.",
+    "anime": "Fullmetal Alchemist: Brotherhood",
+    "author": "Edward Elric"
+  },
+  {
+    "id": 2,
+    "quote": "Trabajar duro por algo que no te importa se llama estrés. Trabajar duro por algo que amas se llama pasión.",
+    "anime": "Naruto",
+    "author": "Rock Lee"
+  },
+  {
+    "id": 3,
+    "quote": "No importa cuántas veces caigas, siempre tienes que levantarte.",
+    "anime": "Naruto",
+    "author": "Might Guy"
+  },
+  {
+    "id": 4,
+    "quote": "Si no te atreves a hacer nada, no tienes derecho a desesperarte.",
+    "anime": "Attack on Titan",
+    "author": "Armin Arlert"
+  },
+  {
+    "id": 5,
+    "quote": "La gente no puede cambiar el pasado, pero puede decidir su futuro.",
+    "anime": "Fullmetal Alchemist: Brotherhood",
+    "author": "Roy Mustang"
+  },
+  {
+    "id": 6,
+    "quote": "El poder no es lo que te hace grande. Es el coraje de usarlo.",
+    "anime": "Dragon Ball Z",
+    "author": "Goku"
+  },
+  {
+    "id": 7,
+    "quote": "Cuando te golpean desde lo más alto, tienes que mirar hacia arriba.",
+    "anime": "Haikyuu!!",
+    "author": "Shoyo Hinata"
+  },
+  {
+    "id": 8,
+    "quote": "No tengo miedo de morir. Tengo miedo de no vivir.",
+    "anime": "Bleach",
+    "author": "Ichigo Kurosaki"
+  },
+  {
+    "id": 9,
+    "quote": "Si no cambias algo ahora, nada cambiará.",
+    "anime": "Assassination Classroom",
+    "author": "Koro-sensei"
+  },
+  {
+    "id": 10,
+    "quote": "Un hombre que no puede cumplir sus promesas no es más que basura.",
+    "anime": "Naruto",
+    "author": "Kakashi Hatake"
+  },
+  {
+    "id": 11,
+    "quote": "No hay atajos hacia ningún lugar que valga la pena ir.",
+    "anime": "Fullmetal Alchemist",
+    "author": "Edward Elric"
+  },
+  {
+    "id": 12,
+    "quote": "La verdadera victoria no es vencer al enemigo, sino recuperar a un compañero perdido.",
+    "anime": "Naruto",
+    "author": "Naruto Uzumaki"
+  },
+  {
+    "id": 13,
+    "quote": "Si crees que estoy en el lugar equivocado, demostrádmelo.",
+    "anime": "Haikyuu!!",
+    "author": "Tobio Kageyama"
+  },
+  {
+    "id": 14,
+    "quote": "La esperanza es lo que te da fuerza. El miedo es lo que te paraliza.",
+    "anime": "Attack on Titan",
+    "author": "Eren Yeager"
+  },
+  {
+    "id": 15,
+    "quote": "No se puede ganar sin arriesgarse a perder.",
+    "anime": "Hunter x Hunter",
+    "author": "Killua Zoldyck"
+  },
+  {
+    "id": 16,
+    "quote": "Lo que importa no es cuánto tiempo tienes, sino cómo lo usas.",
+    "anime": "Fairy Tail",
+    "author": "Erza Scarlet"
+  },
+  {
+    "id": 17,
+    "quote": "La debilidad es un pecado.",
+    "anime": "Fullmetal Alchemist: Brotherhood",
+    "author": "Olivier Mira Armstrong"
+  },
+  {
+    "id": 18,
+    "quote": "El esfuerzo supera al talento cuando el talento no se esfuerza.",
+    "anime": "Naruto",
+    "author": "Rock Lee"
+  },
+  {
+    "id": 19,
+    "quote": "No necesito un mundo sin oscuridad. Solo necesito una luz que la atraviese.",
+    "anime": "Sword Art Online",
+    "author": "Kirito"
+  },
+  {
+    "id": 20,
+    "quote": "Convertirse en el mejor ninja nunca fue un sueño vacío para mí.",
+    "anime": "Naruto",
+    "author": "Naruto Uzumaki"
+  },
+  {
+    "id": 21,
+    "quote": "Mientras haya vida, hay esperanza.",
+    "anime": "One Piece",
+    "author": "Monkey D. Luffy"
+  },
+  {
+    "id": 22,
+    "quote": "El dolor es temporal. Rendirse dura para siempre.",
+    "anime": "Haikyuu!!",
+    "author": "Keishin Ukai"
+  },
+  {
+    "id": 23,
+    "quote": "Si no puedes encontrar una razón para seguir luchando, crea una.",
+    "anime": "Bleach",
+    "author": "Ichigo Kurosaki"
+  },
+  {
+    "id": 24,
+    "quote": "Los sueños no se vuelven realidad solos. La sangre, el sudor y el esfuerzo los hacen realidad.",
+    "anime": "One Piece",
+    "author": "Monkey D. Luffy"
+  },
+  {
+    "id": 25,
+    "quote": "Soy el capitán de mi propio destino.",
+    "anime": "One Piece",
+    "author": "Monkey D. Luffy"
+  },
+  {
+    "id": 26,
+    "quote": "No hay vergüenza en caer. La vergüenza está en no volver a levantarse.",
+    "anime": "Dragon Ball Z",
+    "author": "Vegeta"
+  },
+  {
+    "id": 27,
+    "quote": "El futuro pertenece a aquellos que creen en la belleza de sus sueños.",
+    "anime": "My Hero Academia",
+    "author": "Izuku Midoriya"
+  },
+  {
+    "id": 28,
+    "quote": "Seguiré avanzando. Mientras tenga razones para hacerlo.",
+    "anime": "Attack on Titan",
+    "author": "Levi Ackerman"
+  },
+  {
+    "id": 29,
+    "quote": "No me rindo. Eso es lo que define ser un ninja.",
+    "anime": "Naruto",
+    "author": "Naruto Uzumaki"
+  },
+  {
+    "id": 30,
+    "quote": "Si te cansas, aprende a descansar, no a rendirte.",
+    "anime": "Fairy Tail",
+    "author": "Makarov Dreyar"
+  },
+  {
+    "id": 31,
+    "quote": "Las personas fuertes no nacen fuertes. Se vuelven fuertes.",
+    "anime": "Dragon Ball Z",
+    "author": "Goku"
+  },
+  {
+    "id": 32,
+    "quote": "Un guerrero que no tiene dudas es un guerrero invencible.",
+    "anime": "Rurouni Kenshin",
+    "author": "Himura Kenshin"
+  },
+  {
+    "id": 33,
+    "quote": "La vida no es un juego de suerte. Es un juego de habilidades.",
+    "anime": "No Game No Life",
+    "author": "Sora"
+  },
+  {
+    "id": 34,
+    "quote": "No te rindas. Por lo general, es el último momento antes de que ocurra el milagro.",
+    "anime": "Fairy Tail",
+    "author": "Natsu Dragneel"
+  },
+  {
+    "id": 35,
+    "quote": "El que lucha puede perder. El que no lucha ya ha perdido.",
+    "anime": "Naruto",
+    "author": "Might Guy"
+  },
+  {
+    "id": 36,
+    "quote": "No dejes que nadie te diga que no puedes. Demuéstrales lo contrario.",
+    "anime": "My Hero Academia",
+    "author": "All Might"
+  },
+  {
+    "id": 37,
+    "quote": "Los límites existen solo en la mente de los que los aceptan.",
+    "anime": "Dragon Ball Z",
+    "author": "Vegeta"
+  },
+  {
+    "id": 38,
+    "quote": "No importa cuánto tardes en llegar, siempre que no te detengas.",
+    "anime": "One Piece",
+    "author": "Zoro Roronoa"
+  },
+  {
+    "id": 39,
+    "quote": "Si tienes tiempo para preocuparte, también tienes tiempo para actuar.",
+    "anime": "Attack on Titan",
+    "author": "Erwin Smith"
+  },
+  {
+    "id": 40,
+    "quote": "La voluntad de un hombre es más fuerte que cualquier barrera.",
+    "anime": "Fullmetal Alchemist: Brotherhood",
+    "author": "Hohenheim"
+  },
+  {
+    "id": 41,
+    "quote": "No puedes cambiar el mundo sin ensuciarte las manos.",
+    "anime": "Code Geass",
+    "author": "Lelouch Lamperouge"
+  },
+  {
+    "id": 42,
+    "quote": "La única forma de superar al oponente es conocerte a ti mismo primero.",
+    "anime": "Haikyuu!!",
+    "author": "Wakatoshi Ushijima"
+  },
+  {
+    "id": 43,
+    "quote": "Si quieres hacer un cambio real, tienes que sacrificar algo valioso.",
+    "anime": "Fullmetal Alchemist",
+    "author": "Izumi Curtis"
+  },
+  {
+    "id": 44,
+    "quote": "No existe el imposible para alguien que realmente lo intenta.",
+    "anime": "My Hero Academia",
+    "author": "Izuku Midoriya"
+  },
+  {
+    "id": 45,
+    "quote": "Cuando la gente te diga que no puedes, escúchalos. Luego hazlo de todas formas.",
+    "anime": "One Piece",
+    "author": "Shanks"
+  },
+  {
+    "id": 46,
+    "quote": "Vivir no significa solo respirar. Significa crear algo que valga la pena.",
+    "anime": "Hunter x Hunter",
+    "author": "Gon Freecss"
+  },
+  {
+    "id": 47,
+    "quote": "Cargar con el peso de todos no te hace un héroe. Te hace un mártir.",
+    "anime": "Attack on Titan",
+    "author": "Armin Arlert"
+  },
+  {
+    "id": 48,
+    "quote": "La verdadera fuerza no viene de los músculos. Viene del corazón.",
+    "anime": "Dragon Ball Z",
+    "author": "Goku"
+  },
+  {
+    "id": 49,
+    "quote": "Proteger lo que amas es lo que te da poder para luchar.",
+    "anime": "Bleach",
+    "author": "Ichigo Kurosaki"
+  },
+  {
+    "id": 50,
+    "quote": "Ser el número uno no significa nada si no tienes a nadie junto a ti.",
+    "anime": "Haikyuu!!",
+    "author": "Tobio Kageyama"
+  },
+  {
+    "id": 51,
+    "quote": "No le temo al futuro. Lo creo.",
+    "anime": "Code Geass",
+    "author": "Lelouch Lamperouge"
+  },
+  {
+    "id": 52,
+    "quote": "Un sueño no se hace realidad con magia. Requiere sudor, decisión y trabajo duro.",
+    "anime": "Naruto",
+    "author": "Rock Lee"
+  },
+  {
+    "id": 53,
+    "quote": "El camino al éxito es siempre más difícil que el camino al fracaso.",
+    "anime": "Fairy Tail",
+    "author": "Erza Scarlet"
+  },
+  {
+    "id": 54,
+    "quote": "La victoria pertenece a quien persiste.",
+    "anime": "One Piece",
+    "author": "Monkey D. Luffy"
+  },
+  {
+    "id": 55,
+    "quote": "Las lágrimas no son una señal de debilidad. Son una señal de que algo importa.",
+    "anime": "Naruto",
+    "author": "Itachi Uchiha"
+  },
+  {
+    "id": 56,
+    "quote": "Juzgar a alguien solo por sus apariencias es la mayor estupidez que existe.",
+    "anime": "Fullmetal Alchemist: Brotherhood",
+    "author": "Edward Elric"
+  },
+  {
+    "id": 57,
+    "quote": "Yo elijo mi propio destino.",
+    "anime": "My Hero Academia",
+    "author": "Katsuki Bakugo"
+  },
+  {
+    "id": 58,
+    "quote": "Hay cosas que solo puedes aprender al arriesgarte.",
+    "anime": "Hunter x Hunter",
+    "author": "Gon Freecss"
+  },
+  {
+    "id": 59,
+    "quote": "Incluso si mi cuerpo colapsa, mi corazón seguirá luchando.",
+    "anime": "Naruto",
+    "author": "Might Guy"
+  },
+  {
+    "id": 60,
+    "quote": "La vida es un libro, y aquellos que no viajan solo leen una página.",
+    "anime": "One Piece",
+    "author": "Robin Nico"
+  },
+  {
+    "id": 61,
+    "quote": "Hazlo bien o no lo hagas.",
+    "anime": "Attack on Titan",
+    "author": "Levi Ackerman"
+  },
+  {
+    "id": 62,
+    "quote": "Un hombre que abandona sus sueños no es más que un cadáver.",
+    "anime": "One Piece",
+    "author": "Monkey D. Luffy"
+  },
+  {
+    "id": 63,
+    "quote": "Convierte tu duda en determinación.",
+    "anime": "My Hero Academia",
+    "author": "All Might"
+  },
+  {
+    "id": 64,
+    "quote": "El tiempo no retrocede. Por eso es tan valioso.",
+    "anime": "Sword Art Online",
+    "author": "Asuna Yuuki"
+  },
+  {
+    "id": 65,
+    "quote": "Si alguna vez caes, levántate con más fuerza que antes.",
+    "anime": "Dragon Ball Super",
+    "author": "Goku"
+  },
+  {
+    "id": 66,
+    "quote": "Rendirse es la opción más fácil, pero nunca la más correcta.",
+    "anime": "My Hero Academia",
+    "author": "Izuku Midoriya"
+  },
+  {
+    "id": 67,
+    "quote": "El resultado de hoy es el esfuerzo de ayer.",
+    "anime": "Haikyuu!!",
+    "author": "Ittetsu Takeda"
+  },
+  {
+    "id": 68,
+    "quote": "La grandeza no se trata de ser mejor que otros. Se trata de ser mejor que tu yo anterior.",
+    "anime": "Dragon Ball Z",
+    "author": "Vegeta"
+  },
+  {
+    "id": 69,
+    "quote": "Morir sin luchar no es vida. Es rendición.",
+    "anime": "Rurouni Kenshin",
+    "author": "Himura Kenshin"
+  },
+  {
+    "id": 70,
+    "quote": "Si tienes compañeros en los que confiar, puedes superar cualquier cosa.",
+    "anime": "Fairy Tail",
+    "author": "Natsu Dragneel"
+  },
+  {
+    "id": 71,
+    "quote": "Quien no puede cambiar a sí mismo no puede cambiar nada.",
+    "anime": "Attack on Titan",
+    "author": "Erwin Smith"
+  },
+  {
+    "id": 72,
+    "quote": "No puedes correr lejos del dolor, pero puedes aprender a sobrevivir con él.",
+    "anime": "Naruto",
+    "author": "Nagato"
+  },
+  {
+    "id": 73,
+    "quote": "La oscuridad no es el enemigo. La ignorancia sí.",
+    "anime": "Code Geass",
+    "author": "Lelouch Lamperouge"
+  },
+  {
+    "id": 74,
+    "quote": "El coraje no es la ausencia del miedo. Es la decisión de que algo más es más importante.",
+    "anime": "Fullmetal Alchemist: Brotherhood",
+    "author": "Roy Mustang"
+  },
+  {
+    "id": 75,
+    "quote": "Prefiero morir peleando que vivir sin propósito.",
+    "anime": "Bleach",
+    "author": "Kenpachi Zaraki"
+  },
+  {
+    "id": 76,
+    "quote": "Si la derrota puede hacerte más fuerte, entonces la derrota también tiene valor.",
+    "anime": "Haikyuu!!",
+    "author": "Keishin Ukai"
+  },
+  {
+    "id": 77,
+    "quote": "Cada persona tiene su propia batalla. Lo importante es nunca abandonarla.",
+    "anime": "Hunter x Hunter",
+    "author": "Killua Zoldyck"
+  },
+  {
+    "id": 78,
+    "quote": "Primero viene el pensamiento, luego viene la organización del pensamiento en ideas, después la idea da lugar al trabajo.",
+    "anime": "Assassination Classroom",
+    "author": "Koro-sensei"
+  },
+  {
+    "id": 79,
+    "quote": "El que no arriesga no gana. Pero tampoco pierde.",
+    "anime": "No Game No Life",
+    "author": "Shiro"
+  },
+  {
+    "id": 80,
+    "quote": "Los sueños son los que te mantienen vivo.",
+    "anime": "One Piece",
+    "author": "Monkey D. Luffy"
+  },
+  {
+    "id": 81,
+    "quote": "La soledad no siempre es dolor. A veces es la cuna de la fortaleza.",
+    "anime": "Naruto",
+    "author": "Gaara"
+  },
+  {
+    "id": 82,
+    "quote": "Cuando te equivoques, admítelo. Cuando tengas razón, cállate.",
+    "anime": "Fullmetal Alchemist",
+    "author": "Izumi Curtis"
+  },
+  {
+    "id": 83,
+    "quote": "Solo cuando estás en lo más oscuro puedes ver las estrellas con más claridad.",
+    "anime": "Sword Art Online",
+    "author": "Kirito"
+  },
+  {
+    "id": 84,
+    "quote": "La determinación puede vencer a la suerte.",
+    "anime": "My Hero Academia",
+    "author": "Izuku Midoriya"
+  },
+  {
+    "id": 85,
+    "quote": "La traición más grande no es la de los enemigos, sino la de los que llaman amigos.",
+    "anime": "Bleach",
+    "author": "Sosuke Aizen"
+  },
+  {
+    "id": 86,
+    "quote": "Cuando la gente tiene razones para proteger lo que ama, se vuelve invencible.",
+    "anime": "Fairy Tail",
+    "author": "Makarov Dreyar"
+  },
+  {
+    "id": 87,
+    "quote": "La gente muere cuando es asesinada.",
+    "anime": "Fate/Stay Night",
+    "author": "Shirou Emiya"
+  },
+  {
+    "id": 88,
+    "quote": "No busques el éxito. Busca la excelencia, y el éxito vendrá solo.",
+    "anime": "Assassination Classroom",
+    "author": "Koro-sensei"
+  },
+  {
+    "id": 89,
+    "quote": "El miedo no existe para paralizarte. Existe para motivarte.",
+    "anime": "Attack on Titan",
+    "author": "Erwin Smith"
+  },
+  {
+    "id": 90,
+    "quote": "Nadie puede escribir tu historia excepto tú.",
+    "anime": "Naruto",
+    "author": "Naruto Uzumaki"
+  },
+  {
+    "id": 91,
+    "quote": "El talento sin esfuerzo es solo potencial. El esfuerzo sin talento es superación.",
+    "anime": "Haikyuu!!",
+    "author": "Shoyo Hinata"
+  },
+  {
+    "id": 92,
+    "quote": "No importa cuántas veces te rompan. Lo que importa es cuántas veces te reconstruyes.",
+    "anime": "Fairy Tail",
+    "author": "Erza Scarlet"
+  },
+  {
+    "id": 93,
+    "quote": "Actúa antes de pensar, o piensa antes de perder la oportunidad.",
+    "anime": "Hunter x Hunter",
+    "author": "Gon Freecss"
+  },
+  {
+    "id": 94,
+    "quote": "Un verdadero líder no empuja a otros. Los inspira.",
+    "anime": "One Piece",
+    "author": "Shanks"
+  },
+  {
+    "id": 95,
+    "quote": "Si te quedas quieto cuando el mundo avanza, te quedas atrás.",
+    "anime": "Dragon Ball Super",
+    "author": "Vegeta"
+  },
+  {
+    "id": 96,
+    "quote": "No busques la perfección. Busca el progreso.",
+    "anime": "My Hero Academia",
+    "author": "All Might"
+  },
+  {
+    "id": 97,
+    "quote": "Las palabras que dices hoy son las cadenas o las alas de tu mañana.",
+    "anime": "Naruto",
+    "author": "Jiraiya"
+  },
+  {
+    "id": 98,
+    "quote": "La vida tiene sabor solo si la vives al máximo.",
+    "anime": "Sword Art Online",
+    "author": "Asuna Yuuki"
+  },
+  {
+    "id": 99,
+    "quote": "Aquellos que no recuerdan el pasado están condenados a repetirlo.",
+    "anime": "Attack on Titan",
+    "author": "Reiner Braun"
+  },
+  {
+    "id": 100,
+    "quote": "Soy exactamente quien decidí ser.",
+    "anime": "My Hero Academia",
+    "author": "Katsuki Bakugo"
+  }
+]

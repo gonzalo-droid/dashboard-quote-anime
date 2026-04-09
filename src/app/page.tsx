@@ -1,65 +1,252 @@
-import Image from "next/image";
+"use client";
 
-export default function Home() {
+export const dynamic = "force-dynamic";
+
+import { useState } from "react";
+import { Quote, QuoteFormData } from "@/types";
+import { useQuotes } from "@/hooks/useQuotes";
+import { useFilters } from "@/hooks/useFilters";
+import { usePagination } from "@/hooks/usePagination";
+import { useToast } from "@/hooks/useToast";
+import { getUniqueAnimes } from "@/lib/utils";
+
+import { Header } from "@/components/layout/Header";
+import { StatsBar } from "@/components/layout/StatsBar";
+import { QuoteFilters } from "@/components/quotes/QuoteFilters";
+import { QuoteTable } from "@/components/quotes/QuoteTable";
+import { QuoteForm } from "@/components/quotes/QuoteForm";
+import { Pagination } from "@/components/quotes/Pagination";
+import { Modal } from "@/components/ui/Modal";
+import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
+import { ToastContainer } from "@/components/ui/Toast";
+import { Button } from "@/components/ui/Button";
+import { Plus, Database, AlertCircle } from "lucide-react";
+
+type ModalMode = { type: "create" } | { type: "edit"; quote: Quote } | null;
+
+export default function DashboardPage() {
+  const { quotes, loading, error, create, update, remove } = useQuotes();
+  const { filters, sort, filteredQuotes, setSearch, setAnime, toggleCategory, setSort, clearFilters, activeFilterCount } =
+    useFilters(quotes);
+  const { page, pageSize, total, totalPages, paginated, pageSizeOptions, setPage, setPageSize } =
+    usePagination(filteredQuotes);
+  const toast = useToast();
+
+  const [modal, setModal] = useState<ModalMode>(null);
+  const [deleteTarget, setDeleteTarget] = useState<Quote | null>(null);
+  const [deleting, setDeleting] = useState(false);
+
+  const animeOptions = getUniqueAnimes(quotes);
+
+  async function handleSubmit(data: QuoteFormData) {
+    if (modal?.type === "edit") {
+      await update(modal.quote.id, data);
+      toast.success("Quote actualizada correctamente.");
+    } else {
+      await create(data);
+      toast.success("Quote creada correctamente.");
+    }
+    setModal(null);
+  }
+
+  async function handleDelete() {
+    if (!deleteTarget) return;
+    setDeleting(true);
+    try {
+      await remove(deleteTarget.id);
+      toast.success("Quote eliminada.");
+      setDeleteTarget(null);
+    } catch {
+      toast.error("Error al eliminar la quote.");
+    } finally {
+      setDeleting(false);
+    }
+  }
+
+  function handleFormError(err: unknown) {
+    const message = err instanceof Error ? err.message : "Error inesperado.";
+    toast.error(message);
+  }
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+    <div className="min-h-screen bg-gray-950 text-gray-100">
+      <Header totalQuotes={quotes.length} connected={!error && !loading} />
+
+      <main className="max-w-screen-xl mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
+        {/* Stats */}
+        {!loading && !error && quotes.length > 0 && <StatsBar quotes={quotes} />}
+
+        {/* Main card */}
+        <div className="rounded-2xl border border-gray-800 bg-gray-900 overflow-hidden">
+          {/* Toolbar */}
+          <div className="flex items-center justify-between flex-wrap gap-4 px-5 py-4 border-b border-gray-800">
+            <div>
+              <h2 className="text-base font-semibold text-gray-100">Quotes</h2>
+              {!loading && (
+                <p className="text-xs text-gray-500 mt-0.5">
+                  {filteredQuotes.length} resultado{filteredQuotes.length !== 1 ? "s" : ""}
+                  {activeFilterCount > 0 &&
+                    ` · ${activeFilterCount} filtro${activeFilterCount !== 1 ? "s" : ""} activo${activeFilterCount !== 1 ? "s" : ""}`}
+                </p>
+              )}
+            </div>
+            <Button onClick={() => setModal({ type: "create" })}>
+              <Plus className="w-4 h-4" />
+              Nueva quote
+            </Button>
+          </div>
+
+          {/* Filters */}
+          <div className="px-5 py-4 border-b border-gray-800 bg-gray-900/50">
+            <QuoteFilters
+              filters={filters}
+              animeOptions={animeOptions}
+              activeFilterCount={activeFilterCount}
+              onSearchChange={setSearch}
+              onAnimeChange={setAnime}
+              onToggleCategory={toggleCategory}
+              onClear={clearFilters}
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </div>
+
+          {/* Content states */}
+          {loading && <LoadingState />}
+
+          {!loading && error && <ErrorState message={error} />}
+
+          {!loading && !error && quotes.length === 0 && (
+            <EmptyState onCreate={() => setModal({ type: "create" })} />
+          )}
+
+          {!loading && !error && quotes.length > 0 && filteredQuotes.length === 0 && (
+            <NoResultsState onClear={clearFilters} />
+          )}
+
+          {!loading && !error && paginated.length > 0 && (
+            <>
+              <QuoteTable
+                quotes={paginated}
+                sort={sort}
+                onSort={setSort}
+                onEdit={(q) => setModal({ type: "edit", quote: q })}
+                onDelete={setDeleteTarget}
+              />
+              <div className="px-5 py-4 border-t border-gray-800">
+                <Pagination
+                  page={page}
+                  pageSize={pageSize}
+                  total={total}
+                  totalPages={totalPages}
+                  pageSizeOptions={pageSizeOptions}
+                  onPageChange={setPage}
+                  onPageSizeChange={setPageSize}
+                />
+              </div>
+            </>
+          )}
         </div>
       </main>
+
+      {/* Create / Edit Modal */}
+      <Modal
+        open={modal !== null}
+        onClose={() => setModal(null)}
+        title={modal?.type === "edit" ? "Editar quote" : "Nueva quote"}
+        size="lg"
+      >
+        {modal !== null && (
+          <QuoteForm
+            initialData={modal.type === "edit" ? modal.quote : undefined}
+            onSubmit={async (data) => {
+              try {
+                await handleSubmit(data);
+              } catch (err) {
+                handleFormError(err);
+                throw err;
+              }
+            }}
+            onCancel={() => setModal(null)}
+          />
+        )}
+      </Modal>
+
+      {/* Delete confirm */}
+      <ConfirmDialog
+        open={deleteTarget !== null}
+        onClose={() => setDeleteTarget(null)}
+        onConfirm={handleDelete}
+        title="Eliminar quote"
+        description={
+          deleteTarget
+            ? `¿Estás seguro de que quieres eliminar la quote de "${deleteTarget.author}" de "${deleteTarget.anime}"? Esta acción no se puede deshacer.`
+            : ""
+        }
+        loading={deleting}
+      />
+
+      {/* Toasts */}
+      <ToastContainer toasts={toast.toasts} onRemove={toast.remove} />
+    </div>
+  );
+}
+
+function LoadingState() {
+  return (
+    <div className="flex flex-col items-center justify-center py-24 gap-4">
+      <div className="relative w-12 h-12">
+        <div className="absolute inset-0 rounded-full border-2 border-indigo-600/20" />
+        <div className="absolute inset-0 rounded-full border-2 border-transparent border-t-indigo-500 animate-spin" />
+      </div>
+      <p className="text-sm text-gray-500">Cargando quotes desde Firebase...</p>
+    </div>
+  );
+}
+
+function ErrorState({ message }: { message: string }) {
+  return (
+    <div className="flex flex-col items-center justify-center py-20 gap-4">
+      <div className="w-12 h-12 rounded-full bg-red-500/10 flex items-center justify-center">
+        <AlertCircle className="w-6 h-6 text-red-400" />
+      </div>
+      <div className="text-center">
+        <p className="text-sm font-medium text-gray-300">Error de conexión</p>
+        <p className="text-xs text-gray-500 mt-1 max-w-sm">{message}</p>
+      </div>
+    </div>
+  );
+}
+
+function EmptyState({ onCreate }: { onCreate: () => void }) {
+  return (
+    <div className="flex flex-col items-center justify-center py-24 gap-5">
+      <div className="w-16 h-16 rounded-2xl bg-gray-800 border border-gray-700 flex items-center justify-center">
+        <Database className="w-8 h-8 text-gray-600" />
+      </div>
+      <div className="text-center">
+        <p className="text-base font-medium text-gray-300">Sin quotes aún</p>
+        <p className="text-sm text-gray-500 mt-1">Crea tu primera quote para empezar.</p>
+      </div>
+      <Button onClick={onCreate}>
+        <Plus className="w-4 h-4" />
+        Crear primera quote
+      </Button>
+    </div>
+  );
+}
+
+function NoResultsState({ onClear }: { onClear: () => void }) {
+  return (
+    <div className="flex flex-col items-center justify-center py-20 gap-4">
+      <div className="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center">
+        <span className="text-2xl">🔍</span>
+      </div>
+      <div className="text-center">
+        <p className="text-sm font-medium text-gray-300">Sin resultados</p>
+        <p className="text-xs text-gray-500 mt-1">Prueba ajustando los filtros.</p>
+      </div>
+      <Button variant="outline" size="sm" onClick={onClear}>
+        Limpiar filtros
+      </Button>
     </div>
   );
 }
