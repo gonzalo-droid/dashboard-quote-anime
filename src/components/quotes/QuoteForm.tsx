@@ -1,16 +1,17 @@
 "use client";
 
-import { useState, useEffect, FormEvent } from "react";
-import { Quote, QuoteFormData, Category } from "@/types";
+import { useState, FormEvent } from "react";
+import { Quote, QuoteFormData, Category, AnimeImagesMap } from "@/types";
 import { Input, Textarea } from "@/components/ui/Input";
 import { Button } from "@/components/ui/Button";
 import { CategorySelector } from "./CategorySelector";
 import { validateCategories } from "@/lib/categories";
 import { isValidUrl } from "@/lib/utils";
-import { ImageIcon, ExternalLink } from "lucide-react";
+import { Link2, Images, ChevronDown } from "lucide-react";
 
 interface QuoteFormProps {
   initialData?: Quote;
+  imagenesMap: AnimeImagesMap;
   onSubmit: (data: QuoteFormData) => Promise<void>;
   onCancel: () => void;
 }
@@ -20,7 +21,7 @@ interface FormErrors {
   author?: string;
   quote?: string;
   categories?: string;
-  imageUrl?: string;
+  animeSlug?: string;
 }
 
 const EMPTY_FORM: QuoteFormData = {
@@ -28,10 +29,10 @@ const EMPTY_FORM: QuoteFormData = {
   author: "",
   quote: "",
   categories: null,
-  imageUrl: null,
+  animeSlug: null,
 };
 
-export function QuoteForm({ initialData, onSubmit, onCancel }: QuoteFormProps) {
+export function QuoteForm({ initialData, imagenesMap, onSubmit, onCancel }: QuoteFormProps) {
   const [form, setForm] = useState<QuoteFormData>(
     initialData
       ? {
@@ -39,17 +40,16 @@ export function QuoteForm({ initialData, onSubmit, onCancel }: QuoteFormProps) {
           author: initialData.author,
           quote: initialData.quote,
           categories: initialData.categories,
-          imageUrl: initialData.imageUrl,
+          animeSlug: initialData.animeSlug,
         }
       : EMPTY_FORM
   );
   const [errors, setErrors] = useState<FormErrors>({});
   const [loading, setLoading] = useState(false);
-  const [imagePreviewError, setImagePreviewError] = useState(false);
+  const [showSlugList, setShowSlugList] = useState(false);
 
-  useEffect(() => {
-    setImagePreviewError(false);
-  }, [form.imageUrl]);
+  const availableSlugs = Object.keys(imagenesMap).sort();
+  const linkedImages = form.animeSlug ? (imagenesMap[form.animeSlug] ?? []) : [];
 
   function setField<K extends keyof QuoteFormData>(key: K, value: QuoteFormData[K]) {
     setForm((prev) => ({ ...prev, [key]: value }));
@@ -68,8 +68,8 @@ export function QuoteForm({ initialData, onSubmit, onCancel }: QuoteFormProps) {
       if (catError) e.categories = catError;
     }
 
-    if (form.imageUrl && form.imageUrl.trim() && !isValidUrl(form.imageUrl)) {
-      e.imageUrl = "La URL no es válida. Debe comenzar con http:// o https://";
+    if (form.animeSlug && !form.animeSlug.trim().match(/^[a-z0-9-]+$/)) {
+      e.animeSlug = "El slug solo puede contener letras minúsculas, números y guiones.";
     }
 
     return e;
@@ -90,14 +90,12 @@ export function QuoteForm({ initialData, onSubmit, onCancel }: QuoteFormProps) {
         author: form.author.trim(),
         quote: form.quote.trim(),
         categories: form.categories && form.categories.length > 0 ? form.categories : null,
-        imageUrl: form.imageUrl && form.imageUrl.trim() ? form.imageUrl.trim() : null,
+        animeSlug: form.animeSlug?.trim() || null,
       });
     } finally {
       setLoading(false);
     }
   }
-
-  const hasValidImageUrl = form.imageUrl != null && form.imageUrl.trim() !== "" && isValidUrl(form.imageUrl);
 
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-5">
@@ -133,46 +131,71 @@ export function QuoteForm({ initialData, onSubmit, onCancel }: QuoteFormProps) {
         error={errors.categories}
       />
 
+      {/* Anime Slug */}
       <div className="flex flex-col gap-2">
-        <Input
-          label="URL de imagen (Cloudinary)"
-          placeholder="https://res.cloudinary.com/..."
-          value={form.imageUrl ?? ""}
-          onChange={(e) => setField("imageUrl", e.target.value || null)}
-          error={errors.imageUrl}
-          leftIcon={<ImageIcon className="w-4 h-4" />}
-          hint="Opcional. URL directa de la imagen desde Cloudinary."
-        />
+        <div className="relative">
+          <Input
+            label="Anime Slug"
+            placeholder="ej: fullmetal-alchemist"
+            value={form.animeSlug ?? ""}
+            onChange={(e) => setField("animeSlug", e.target.value || null)}
+            error={errors.animeSlug}
+            leftIcon={<Link2 className="w-4 h-4" />}
+            hint="Identificador del anime en el nodo imagenes. Solo minúsculas, números y guiones."
+          />
+          {availableSlugs.length > 0 && (
+            <button
+              type="button"
+              onClick={() => setShowSlugList((v) => !v)}
+              className="absolute right-2 top-7 text-gray-500 hover:text-gray-300 transition-colors"
+              title="Ver slugs disponibles"
+            >
+              <ChevronDown className={`w-4 h-4 transition-transform ${showSlugList ? "rotate-180" : ""}`} />
+            </button>
+          )}
+        </div>
 
-        {/* Image Preview */}
-        {hasValidImageUrl && (
-          <div className="relative rounded-lg overflow-hidden bg-gray-800 border border-gray-700">
-            {!imagePreviewError ? (
-              <div className="relative group">
-                <img
-                  src={form.imageUrl!}
-                  alt="Preview"
-                  className="w-full h-auto object-cover"
-                  onError={() => setImagePreviewError(true)}
-                />
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                  <a
-                    href={form.imageUrl!}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-white text-xs flex items-center gap-1"
-                    onClick={(e) => e.stopPropagation()}
-                  >
-                    <ExternalLink className="w-3.5 h-3.5" /> Ver original
-                  </a>
+        {/* Slug dropdown */}
+        {showSlugList && availableSlugs.length > 0 && (
+          <div className="rounded-lg border border-gray-700 bg-gray-800 divide-y divide-gray-700/50 max-h-40 overflow-y-auto">
+            {availableSlugs.map((slug) => (
+              <button
+                key={slug}
+                type="button"
+                onClick={() => {
+                  setField("animeSlug", slug);
+                  setShowSlugList(false);
+                }}
+                className="w-full flex items-center justify-between px-3 py-2 text-sm text-left hover:bg-gray-700/50 transition-colors"
+              >
+                <span className={form.animeSlug === slug ? "text-indigo-400 font-medium" : "text-gray-300"}>
+                  {slug}
+                </span>
+                <span className="text-xs text-gray-600">
+                  {imagenesMap[slug]?.length ?? 0} img{imagenesMap[slug]?.length !== 1 ? "s" : ""}
+                </span>
+              </button>
+            ))}
+          </div>
+        )}
+
+        {/* Linked images preview */}
+        {linkedImages.length > 0 && (
+          <div className="flex flex-col gap-2">
+            <div className="flex items-center gap-2 text-xs text-gray-500">
+              <Images className="w-3.5 h-3.5" />
+              <span>{linkedImages.length} imagen{linkedImages.length !== 1 ? "es" : ""} vinculada{linkedImages.length !== 1 ? "s" : ""}</span>
+            </div>
+            <div className="flex gap-2 flex-wrap">
+              {linkedImages.slice(0, 6).map((url, i) => (
+                <ImageThumb key={i} src={url} />
+              ))}
+              {linkedImages.length > 6 && (
+                <div className="w-14 h-14 rounded-lg bg-gray-800 border border-gray-700 flex items-center justify-center">
+                  <span className="text-xs text-gray-500">+{linkedImages.length - 6}</span>
                 </div>
-              </div>
-            ) : (
-              <div className="flex flex-col items-center justify-center h-24 gap-2 text-gray-500">
-                <ImageIcon className="w-6 h-6" />
-                <p className="text-xs">No se pudo cargar la imagen</p>
-              </div>
-            )}
+              )}
+            </div>
           </div>
         )}
       </div>
@@ -186,5 +209,18 @@ export function QuoteForm({ initialData, onSubmit, onCancel }: QuoteFormProps) {
         </Button>
       </div>
     </form>
+  );
+}
+
+function ImageThumb({ src }: { src: string }) {
+  const [error, setError] = useState(false);
+  if (error) return null;
+  return (
+    <img
+      src={src}
+      alt=""
+      className="w-14 h-14 rounded-lg object-cover border border-gray-700"
+      onError={() => setError(true)}
+    />
   );
 }

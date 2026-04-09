@@ -5,6 +5,7 @@ export const dynamic = "force-dynamic";
 import { useState } from "react";
 import { Quote, QuoteFormData } from "@/types";
 import { useQuotes } from "@/hooks/useQuotes";
+import { useImagenes } from "@/hooks/useImagenes";
 import { useFilters } from "@/hooks/useFilters";
 import { usePagination } from "@/hooks/usePagination";
 import { useToast } from "@/hooks/useToast";
@@ -16,16 +17,22 @@ import { QuoteFilters } from "@/components/quotes/QuoteFilters";
 import { QuoteTable } from "@/components/quotes/QuoteTable";
 import { QuoteForm } from "@/components/quotes/QuoteForm";
 import { Pagination } from "@/components/quotes/Pagination";
+import { ImagenesSection } from "@/components/imagenes/ImagenesSection";
 import { Modal } from "@/components/ui/Modal";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { ToastContainer } from "@/components/ui/Toast";
 import { Button } from "@/components/ui/Button";
 import { Plus, Database, AlertCircle } from "lucide-react";
 
+type Tab = "quotes" | "imagenes";
 type ModalMode = { type: "create" } | { type: "edit"; quote: Quote } | null;
 
 export default function DashboardPage() {
-  const { quotes, loading, error, create, update, remove } = useQuotes();
+  const [activeTab, setActiveTab] = useState<Tab>("quotes");
+
+  const { quotes, loading: quotesLoading, error: quotesError, create, update, remove } = useQuotes();
+  const { imagenesMap, loading: imagenesLoading, error: imagenesError, addUrl, removeUrl, createAnime, deleteAnime } = useImagenes();
+
   const { filters, sort, filteredQuotes, setSearch, setAnime, toggleCategory, setSort, clearFilters, activeFilterCount } =
     useFilters(quotes);
   const { page, pageSize, total, totalPages, paginated, pageSizeOptions, setPage, setPageSize } =
@@ -37,8 +44,10 @@ export default function DashboardPage() {
   const [deleting, setDeleting] = useState(false);
 
   const animeOptions = getUniqueAnimes(quotes);
+  const totalAnimes = Object.keys(imagenesMap).length;
+  const connected = !quotesError && !quotesLoading && !imagenesError;
 
-  async function handleSubmit(data: QuoteFormData) {
+  async function handleQuoteSubmit(data: QuoteFormData) {
     if (modal?.type === "edit") {
       await update(modal.quote.id, data);
       toast.success("Quote actualizada correctamente.");
@@ -63,91 +72,111 @@ export default function DashboardPage() {
     }
   }
 
-  function handleFormError(err: unknown) {
-    const message = err instanceof Error ? err.message : "Error inesperado.";
-    toast.error(message);
-  }
-
   return (
     <div className="min-h-screen bg-gray-950 text-gray-100">
-      <Header totalQuotes={quotes.length} connected={!error && !loading} />
+      <Header
+        totalQuotes={quotes.length}
+        totalAnimes={totalAnimes}
+        connected={connected}
+        activeTab={activeTab}
+        onTabChange={setActiveTab}
+      />
 
       <main className="max-w-screen-xl mx-auto px-4 sm:px-6 py-8 flex flex-col gap-6">
-        {/* Stats */}
-        {!loading && !error && quotes.length > 0 && <StatsBar quotes={quotes} />}
 
-        {/* Main card */}
-        <div className="rounded-2xl border border-gray-800 bg-gray-900 overflow-hidden">
-          {/* Toolbar */}
-          <div className="flex items-center justify-between flex-wrap gap-4 px-5 py-4 border-b border-gray-800">
-            <div>
-              <h2 className="text-base font-semibold text-gray-100">Quotes</h2>
-              {!loading && (
-                <p className="text-xs text-gray-500 mt-0.5">
-                  {filteredQuotes.length} resultado{filteredQuotes.length !== 1 ? "s" : ""}
-                  {activeFilterCount > 0 &&
-                    ` · ${activeFilterCount} filtro${activeFilterCount !== 1 ? "s" : ""} activo${activeFilterCount !== 1 ? "s" : ""}`}
-                </p>
-              )}
-            </div>
-            <Button onClick={() => setModal({ type: "create" })}>
-              <Plus className="w-4 h-4" />
-              Nueva quote
-            </Button>
-          </div>
+        {/* ── QUOTES TAB ── */}
+        {activeTab === "quotes" && (
+          <>
+            {!quotesLoading && !quotesError && quotes.length > 0 && (
+              <StatsBar quotes={quotes} />
+            )}
 
-          {/* Filters */}
-          <div className="px-5 py-4 border-b border-gray-800 bg-gray-900/50">
-            <QuoteFilters
-              filters={filters}
-              animeOptions={animeOptions}
-              activeFilterCount={activeFilterCount}
-              onSearchChange={setSearch}
-              onAnimeChange={setAnime}
-              onToggleCategory={toggleCategory}
-              onClear={clearFilters}
-            />
-          </div>
+            <div className="rounded-2xl border border-gray-800 bg-gray-900 overflow-hidden">
+              {/* Toolbar */}
+              <div className="flex items-center justify-between flex-wrap gap-4 px-5 py-4 border-b border-gray-800">
+                <div>
+                  <h2 className="text-base font-semibold text-gray-100">Quotes</h2>
+                  {!quotesLoading && (
+                    <p className="text-xs text-gray-500 mt-0.5">
+                      {filteredQuotes.length} resultado{filteredQuotes.length !== 1 ? "s" : ""}
+                      {activeFilterCount > 0 &&
+                        ` · ${activeFilterCount} filtro${activeFilterCount !== 1 ? "s" : ""} activo${activeFilterCount !== 1 ? "s" : ""}`}
+                    </p>
+                  )}
+                </div>
+                <Button onClick={() => setModal({ type: "create" })}>
+                  <Plus className="w-4 h-4" />
+                  Nueva quote
+                </Button>
+              </div>
 
-          {/* Content states */}
-          {loading && <LoadingState />}
-
-          {!loading && error && <ErrorState message={error} />}
-
-          {!loading && !error && quotes.length === 0 && (
-            <EmptyState onCreate={() => setModal({ type: "create" })} />
-          )}
-
-          {!loading && !error && quotes.length > 0 && filteredQuotes.length === 0 && (
-            <NoResultsState onClear={clearFilters} />
-          )}
-
-          {!loading && !error && paginated.length > 0 && (
-            <>
-              <QuoteTable
-                quotes={paginated}
-                sort={sort}
-                onSort={setSort}
-                onEdit={(q) => setModal({ type: "edit", quote: q })}
-                onDelete={setDeleteTarget}
-              />
-              <div className="px-5 py-4 border-t border-gray-800">
-                <Pagination
-                  page={page}
-                  pageSize={pageSize}
-                  total={total}
-                  totalPages={totalPages}
-                  pageSizeOptions={pageSizeOptions}
-                  onPageChange={setPage}
-                  onPageSizeChange={setPageSize}
+              {/* Filters */}
+              <div className="px-5 py-4 border-b border-gray-800 bg-gray-900/50">
+                <QuoteFilters
+                  filters={filters}
+                  animeOptions={animeOptions}
+                  activeFilterCount={activeFilterCount}
+                  onSearchChange={setSearch}
+                  onAnimeChange={setAnime}
+                  onToggleCategory={toggleCategory}
+                  onClear={clearFilters}
                 />
               </div>
-            </>
-          )}
-        </div>
+
+              {quotesLoading && <LoadingState message="Cargando quotes desde Firebase..." />}
+              {!quotesLoading && quotesError && <ErrorState message={quotesError} />}
+              {!quotesLoading && !quotesError && quotes.length === 0 && (
+                <EmptyState onCreate={() => setModal({ type: "create" })} />
+              )}
+              {!quotesLoading && !quotesError && quotes.length > 0 && filteredQuotes.length === 0 && (
+                <NoResultsState onClear={clearFilters} />
+              )}
+              {!quotesLoading && !quotesError && paginated.length > 0 && (
+                <>
+                  <QuoteTable
+                    quotes={paginated}
+                    sort={sort}
+                    imagenesMap={imagenesMap}
+                    onSort={setSort}
+                    onEdit={(q) => setModal({ type: "edit", quote: q })}
+                    onDelete={setDeleteTarget}
+                  />
+                  <div className="px-5 py-4 border-t border-gray-800">
+                    <Pagination
+                      page={page}
+                      pageSize={pageSize}
+                      total={total}
+                      totalPages={totalPages}
+                      pageSizeOptions={pageSizeOptions}
+                      onPageChange={setPage}
+                      onPageSizeChange={setPageSize}
+                    />
+                  </div>
+                </>
+              )}
+            </div>
+          </>
+        )}
+
+        {/* ── IMAGENES TAB ── */}
+        {activeTab === "imagenes" && (
+          <div className="rounded-2xl border border-gray-800 bg-gray-900 overflow-hidden">
+            <ImagenesSection
+              imagenesMap={imagenesMap}
+              loading={imagenesLoading}
+              error={imagenesError}
+              onAddUrl={addUrl}
+              onRemoveUrl={removeUrl}
+              onCreateAnime={createAnime}
+              onDeleteAnime={deleteAnime}
+              onToastSuccess={toast.success}
+              onToastError={toast.error}
+            />
+          </div>
+        )}
       </main>
 
-      {/* Create / Edit Modal */}
+      {/* Create / Edit Quote Modal */}
       <Modal
         open={modal !== null}
         onClose={() => setModal(null)}
@@ -157,11 +186,13 @@ export default function DashboardPage() {
         {modal !== null && (
           <QuoteForm
             initialData={modal.type === "edit" ? modal.quote : undefined}
+            imagenesMap={imagenesMap}
             onSubmit={async (data) => {
               try {
-                await handleSubmit(data);
+                await handleQuoteSubmit(data);
               } catch (err) {
-                handleFormError(err);
+                const message = err instanceof Error ? err.message : "Error inesperado.";
+                toast.error(message);
                 throw err;
               }
             }}
@@ -178,26 +209,25 @@ export default function DashboardPage() {
         title="Eliminar quote"
         description={
           deleteTarget
-            ? `¿Estás seguro de que quieres eliminar la quote de "${deleteTarget.author}" de "${deleteTarget.anime}"? Esta acción no se puede deshacer.`
+            ? `¿Eliminar la quote de "${deleteTarget.author}" de "${deleteTarget.anime}"? Esta acción no se puede deshacer.`
             : ""
         }
         loading={deleting}
       />
 
-      {/* Toasts */}
       <ToastContainer toasts={toast.toasts} onRemove={toast.remove} />
     </div>
   );
 }
 
-function LoadingState() {
+function LoadingState({ message }: { message: string }) {
   return (
     <div className="flex flex-col items-center justify-center py-24 gap-4">
       <div className="relative w-12 h-12">
         <div className="absolute inset-0 rounded-full border-2 border-indigo-600/20" />
         <div className="absolute inset-0 rounded-full border-2 border-transparent border-t-indigo-500 animate-spin" />
       </div>
-      <p className="text-sm text-gray-500">Cargando quotes desde Firebase...</p>
+      <p className="text-sm text-gray-500">{message}</p>
     </div>
   );
 }

@@ -34,7 +34,7 @@ function snapshotToQuotes(snapshot: DataSnapshot): Quote[] {
       categories: Array.isArray(raw.categories) && raw.categories.length > 0
         ? (raw.categories as Quote["categories"])
         : null,
-      imageUrl: raw.imageUrl ? (raw.imageUrl as string) : null,
+      animeSlug: raw.animeSlug ? (raw.animeSlug as string) : null,
     };
   });
 }

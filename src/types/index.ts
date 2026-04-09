@@ -16,7 +16,7 @@ export interface Quote {
   author: string;
   quote: string;
   categories: Category[] | null;
-  imageUrl: string | null;
+  animeSlug: string | null;
 }
 
 export type QuoteFormData = Omit<Quote, "id">;
@@ -45,4 +45,13 @@ export interface PaginationConfig {
   page: number;
   pageSize: number;
   total: number;
+}
+
+/** Map of animeSlug → array of image URLs (from "imagenes" Firebase node) */
+export type AnimeImagesMap = Record<string, string[]>;
+
+/** Flat entry used for rendering the imagenes table */
+export interface AnimeImageEntry {
+  slug: string;
+  urls: string[];
 }
