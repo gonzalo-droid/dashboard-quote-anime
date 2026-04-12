@@ -1,0 +1,505 @@
+[
+  {
+    "quote": "Aquellos que rompen las reglas son basura, pero los que abandonan a sus compañeros son mucho peor que basura.",
+    "anime": "Naruto",
+    "animeSlug": "naruto",
+    "author": "Obito Uchiha",
+    "categories": [
+      "reflexión",
+      "amistad",
+      "sacrificio"
+    ]
+  },
+  {
+    "quote": "La vida de la gente no termina cuando mueren. Termina cuando pierden la fe.",
+    "anime": "Naruto",
+    "animeSlug": "naruto",
+    "author": "Itachi Uchiha",
+    "categories": [
+      "reflexión",
+      "esperanza"
+    ]
+  },
+  {
+    "quote": "El trabajo duro es inútil para aquellos que no creen en sí mismos.",
+    "anime": "Naruto",
+    "animeSlug": "naruto",
+    "author": "Naruto Uzumaki",
+    "categories": [
+      "motivación",
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Conocer cómo se siente el dolor es exactamente la razón por la que tratamos de ser amables con los demás.",
+    "anime": "Naruto",
+    "animeSlug": "naruto",
+    "author": "Jiraiya",
+    "categories": [
+      "reflexión",
+      "tristeza",
+      "amistad"
+    ]
+  },
+  {
+    "quote": "No es la cara lo que hace que alguien sea un monstruo, son las decisiones que uno toma en su vida.",
+    "anime": "Naruto",
+    "animeSlug": "naruto",
+    "author": "Naruto Uzumaki",
+    "categories": [
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Hemos caminado a través de la oscuridad de este mundo, es por eso que somos capaces de ver incluso una partícula de luz.",
+    "anime": "Naruto",
+    "animeSlug": "naruto",
+    "author": "Gaara",
+    "categories": [
+      "esperanza",
+      "lucha",
+      "soledad"
+    ]
+  },
+  {
+    "quote": "Los que no son capaces de conocerse a sí mismos están condenados a fracasar.",
+    "anime": "Naruto",
+    "animeSlug": "naruto",
+    "author": "Itachi Uchiha",
+    "categories": [
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Cuando te rindes, tus sueños y todo lo demás se han ido.",
+    "anime": "Naruto",
+    "animeSlug": "naruto",
+    "author": "Naruto Uzumaki",
+    "categories": [
+      "motivación",
+      "lucha",
+      "esperanza"
+    ]
+  },
+  {
+    "quote": "Mi lema es ser más fuerte que ayer. Si es necesario, estaré más fuerte que hace un minuto.",
+    "anime": "Naruto",
+    "animeSlug": "naruto",
+    "author": "Rock Lee",
+    "categories": [
+      "motivación",
+      "lucha"
+    ]
+  },
+    {
+    "quote": "Nadie puede detener a aquellos que empezaron a abrir las alas.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Aoi Todo",
+    "categories": [
+      "motivación",
+      "lucha"
+    ]
+  },
+  {
+    "quote": "Quiero salvar a mucha gente para que me acompañen el día de mi muerte.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Itadori Yuuji",
+    "categories": [
+      "sacrificio",
+      "esperanza",
+      "soledad"
+    ]
+  },
+  {
+    "quote": "Ahora que tienes una meta debes concentrarte en alcanzarla.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Gojo Satoru",
+    "categories": [
+      "motivación"
+    ]
+  },
+  {
+    "quote": "Todos somos hechiceros, entendemos el peligro de la profesión, mientras continuemos con vida nuestros compañeros caídos no van a conocer la verdadera derrota.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Aoi Todo",
+    "categories": [
+      "amistad",
+      "sacrificio",
+      "lucha"
+    ]
+  },
+  {
+    "quote": "No se trata de si puedo. Tengo que hacerlo.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Megumi Fushiguro",
+    "categories": [
+      "lucha",
+      "sacrificio"
+    ]
+  },
+  {
+    "quote": "Buscar a alguien a quien culpar es una pena.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Satoru Gojo",
+    "categories": [
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "No sé cómo me sentiré cuando esté muerto, pero no quiero arrepentirme de la forma en que viví.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Yuji Itadori",
+    "categories": [
+      "reflexión",
+      "esperanza"
+    ]
+  },
+  {
+    "quote": "La acumulación de esas pequeñas desesperaciones es lo que hace que una persona sea adulta.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Kento Nanami",
+    "categories": [
+      "reflexión",
+      "tristeza"
+    ]
+  },
+  {
+    "quote": "Ayúdalos. Solo hazlo. De esa manera, cuando mueras, no morirás solo.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Wasuke Itadori",
+    "categories": [
+      "amistad",
+      "sacrificio",
+      "soledad"
+    ]
+  },
+  {
+    "quote": "Voy a estar bien. Soy el más fuerte que hay, después de todo.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Satoru Gojo",
+    "categories": [
+      "orgullo",
+      "motivación"
+    ]
+  },
+  {
+    "quote": "Alegraos chicos, al menos estoy aquí.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Nobara Kugisaki",
+    "categories": [
+      "orgullo",
+      "amistad"
+    ]
+  },
+  {
+    "quote": "Esto es solo mi opinión, pero no hay peor maldición que el amor.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Satoru Gojo",
+    "categories": [
+      "amor",
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "No tienen que ser todos. Solo ayuda a la gente que te rodea, tanto como sea posible.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Wasuke Itadori",
+    "categories": [
+      "amistad",
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Ayudaré a la gente de manera desigual.",
+    "anime": "Jujutsu Kaisen",
+    "animeSlug": "jujutsu-kaisen",
+    "author": "Megumi Fushiguro",
+    "categories": [
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Este mundo es despiadado, y también es muy hermoso.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Mikasa Ackerman",
+    "categories": [
+      "reflexión",
+      "tristeza"
+    ]
+  },
+  {
+    "quote": "Soy un esclavo de la libertad.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Eren Jaeger",
+    "categories": [
+      "reflexión",
+      "lucha"
+    ]
+  },
+  {
+    "quote": "Sin bajas, ¡no te atrevas a morir!",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Levi Ackerman",
+    "categories": [
+      "lucha",
+      "sacrificio",
+      "amistad"
+    ]
+  },
+  {
+    "quote": "Alguien que no puede hacer sacrificios nunca puede cambiar nada.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Armin Arlert",
+    "categories": [
+      "sacrificio",
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Si ganas, vives. Si pierdes, mueres. Si no luchas, no puedes ganar.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Eren Jaeger",
+    "categories": [
+      "lucha",
+      "motivación"
+    ]
+  },
+  {
+    "quote": "Si empiezas a arrepentirte, entorpecerás tus decisiones futuras y dejarás que otros tomen tus decisiones por ti. Lo único que te queda entonces es morir.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Levi Ackerman",
+    "categories": [
+      "reflexión",
+      "lucha"
+    ]
+  },
+  {
+    "quote": "Muchas veces te enfrentas a una situación de la que no sabes nada. Lo que necesitas es ser rápido para actuar y tomar decisiones difíciles en los peores escenarios.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Levi Ackerman",
+    "categories": [
+      "reflexión",
+      "lucha"
+    ]
+  },
+  {
+    "quote": "Tenemos que dejar de vivir para los demás. A partir de ahora, ¡vivamos para nosotros mismos!",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Historia Reiss",
+    "categories": [
+      "motivación",
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Aunque tengas tus razones y haya cosas que no puedas contarme, pase lo que pase, estoy de tu lado.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Historia Reiss",
+    "categories": [
+      "amistad",
+      "amor"
+    ]
+  },
+  {
+    "quote": "Desde que entré en el cuerpo de reconocimiento, se me muere la gente todos los días. Un día u otro, todos los que te importan acaban muriendo. Es algo que simplemente no podemos aceptar.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Hange Zoë",
+    "categories": [
+      "tristeza",
+      "sacrificio",
+      "soledad"
+    ]
+  },
+  {
+    "quote": "Incluso en los momentos de mayor desesperación, supongo que aún podemos encontrar esperanza.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Hange Zoë",
+    "categories": [
+      "esperanza",
+      "tristeza"
+    ]
+  },
+  {
+    "quote": "Para superar a los monstruos, debes estar dispuesto a abandonar tu humanidad.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Armin Arlert",
+    "categories": [
+      "sacrificio",
+      "reflexión",
+      "lucha"
+    ]
+  },
+  {
+    "quote": "No me gustan los términos de buena o mala persona. Para algunos eres una buena persona, mientras que para otros eres una mala persona.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Armin Arlert",
+    "categories": [
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Simplemente seguiré avanzando, hasta que haya matado a todos mis enemigos.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Eren Jaeger",
+    "categories": [
+      "lucha",
+      "motivación"
+    ]
+  },
+  {
+    "quote": "Si solo nos centramos en hacer las mejores jugadas, nunca superaremos a nuestro oponente. Cuando sea necesario, debemos estar dispuestos a correr grandes riesgos.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Erwin Smith",
+    "categories": [
+      "lucha",
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Somos nosotros quienes damos sentido a la vida de nuestros compañeros caídos.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Erwin Smith",
+    "categories": [
+      "sacrificio",
+      "amistad",
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Nadie puede predecir el resultado. Cada decisión que tomas solo tiene sentido al afectar tu siguiente decisión.",
+    "anime": "Attack on Titan",
+    "animeSlug": "attack-on-titan",
+    "author": "Erwin Smith",
+    "categories": [
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Una lección sin dolor no tiene sentido. Eso es porque no se puede ganar algo sin sacrificar algo a cambio.",
+    "anime": "Fullmetal Alchemist",
+    "animeSlug": "fullmetal-alchemist",
+    "author": "Edward Elric",
+    "categories": [
+      "sacrificio",
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Nada es perfecto. El mundo no es perfecto, pero está ahí para nosotros, haciendo lo mejor que puede. Eso es lo que hace que sea tan condenadamente hermoso.",
+    "anime": "Fullmetal Alchemist",
+    "animeSlug": "fullmetal-alchemist",
+    "author": "Roy Mustang",
+    "categories": [
+      "reflexión",
+      "esperanza"
+    ]
+  },
+  {
+    "quote": "Levántate y camina. Sigue avanzando.",
+    "anime": "Fullmetal Alchemist",
+    "animeSlug": "fullmetal-alchemist",
+    "author": "Edward Elric",
+    "categories": [
+      "motivación",
+      "lucha"
+    ]
+  },
+  {
+    "quote": "La vida que se ha perdido no se puede recuperar. Esa verdad es lo que nos muestra el significado y el valor de vivir.",
+    "anime": "Fullmetal Alchemist",
+    "animeSlug": "fullmetal-alchemist",
+    "author": "Roy Mustang",
+    "categories": [
+      "reflexión",
+      "tristeza"
+    ]
+  },
+  {
+    "quote": "La humanidad no puede obtener nada sin antes dar algo a cambio. Para obtener algo, algo de igual valor debe perderse.",
+    "anime": "Fullmetal Alchemist",
+    "animeSlug": "fullmetal-alchemist",
+    "author": "Alphonse Elric",
+    "categories": [
+      "sacrificio",
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "No somos dioses. Somos humanos. Pequeños e insignificantes humanos que no pudimos salvar ni a una niña.",
+    "anime": "Fullmetal Alchemist",
+    "animeSlug": "fullmetal-alchemist",
+    "author": "Edward Elric",
+    "categories": [
+      "tristeza",
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Si todos los que pierden una guerra juraran venganza, la venganza no tendría fin.",
+    "anime": "Fullmetal Alchemist",
+    "animeSlug": "fullmetal-alchemist",
+    "author": "Edward Elric",
+    "categories": [
+      "reflexión",
+      "lucha"
+    ]
+  },
+  {
+    "quote": "La guerra no determina quién tiene razón, solo quién queda.",
+    "anime": "Fullmetal Alchemist",
+    "animeSlug": "fullmetal-alchemist",
+    "author": "Riza Hawkeye",
+    "categories": [
+      "reflexión"
+    ]
+  },
+  {
+    "quote": "Perdí mis peones, mi caballo, mi torre, mi alfil e incluso mi reina. Pero no es jaque mate todavía.",
+    "anime": "Fullmetal Alchemist",
+    "animeSlug": "fullmetal-alchemist",
+    "author": "Roy Mustang",
+    "categories": [
+      "lucha",
+      "esperanza"
+    ]
+  },
+  {
+    "quote": "Eres lo suficientemente fuerte para hacer tu propio camino.",
+    "anime": "Fullmetal Alchemist",
+    "animeSlug": "fullmetal-alchemist",
+    "author": "Edward Elric",
+    "categories": [
+      "motivación",
+      "orgullo"
+    ]
+  }
+]

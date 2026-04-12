@@ -16,13 +16,14 @@ import { StatsBar } from "@/components/layout/StatsBar";
 import { QuoteFilters } from "@/components/quotes/QuoteFilters";
 import { QuoteTable } from "@/components/quotes/QuoteTable";
 import { QuoteForm } from "@/components/quotes/QuoteForm";
+import { ImportQuotesModal } from "@/components/quotes/ImportQuotesModal";
 import { Pagination } from "@/components/quotes/Pagination";
 import { ImagenesSection } from "@/components/imagenes/ImagenesSection";
 import { Modal } from "@/components/ui/Modal";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { ToastContainer } from "@/components/ui/Toast";
 import { Button } from "@/components/ui/Button";
-import { Plus, Database, AlertCircle } from "lucide-react";
+import { Plus, Database, AlertCircle, Upload } from "lucide-react";
 
 type Tab = "quotes" | "imagenes";
 type ModalMode = { type: "create" } | { type: "edit"; quote: Quote } | null;
@@ -40,6 +41,7 @@ export default function DashboardPage() {
   const toast = useToast();
 
   const [modal, setModal] = useState<ModalMode>(null);
+  const [importOpen, setImportOpen] = useState(false);
   const [deleteTarget, setDeleteTarget] = useState<Quote | null>(null);
   const [deleting, setDeleting] = useState(false);
 
@@ -104,10 +106,16 @@ export default function DashboardPage() {
                     </p>
                   )}
                 </div>
-                <Button onClick={() => setModal({ type: "create" })}>
-                  <Plus className="w-4 h-4" />
-                  Nueva quote
-                </Button>
+                <div className="flex items-center gap-2">
+                  <Button variant="outline" onClick={() => setImportOpen(true)}>
+                    <Upload className="w-4 h-4" />
+                    Importar JSON
+                  </Button>
+                  <Button onClick={() => setModal({ type: "create" })}>
+                    <Plus className="w-4 h-4" />
+                    Nueva quote
+                  </Button>
+                </div>
               </div>
 
               {/* Filters */}
@@ -175,6 +183,18 @@ export default function DashboardPage() {
           </div>
         )}
       </main>
+
+      {/* Import JSON Modal */}
+      <ImportQuotesModal
+        open={importOpen}
+        onClose={() => setImportOpen(false)}
+        onImport={async (quotes) => {
+          for (const q of quotes) {
+            await create(q);
+          }
+          toast.success(`${quotes.length} quote${quotes.length !== 1 ? "s" : ""} importada${quotes.length !== 1 ? "s" : ""}.`);
+        }}
+      />
 
       {/* Create / Edit Quote Modal */}
       <Modal

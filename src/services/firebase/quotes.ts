@@ -65,3 +65,14 @@ export async function updateQuote(id: string, data: QuoteFormData): Promise<void
 export async function deleteQuote(id: string): Promise<void> {
   await remove(quoteRef(id));
 }
+
+export async function importQuotes(
+  items: QuoteFormData[],
+  onProgress?: (done: number, total: number) => void
+): Promise<void> {
+  for (let i = 0; i < items.length; i++) {
+    const newRef = push(quotesRef());
+    await set(newRef, items[i]);
+    onProgress?.(i + 1, items.length);
+  }
+}
