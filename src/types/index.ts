@@ -10,6 +10,8 @@ export type Category =
   | "esperanza"
   | "orgullo";
 
+export type QuoteSize = "short" | "medium" | "long";
+
 export interface Quote {
   id: string;
   anime: string;
@@ -17,6 +19,7 @@ export interface Quote {
   quote: string;
   categories: Category[] | null;
   animeSlug: string | null;
+  size: QuoteSize | null;
 }
 
 export type QuoteFormData = Omit<Quote, "id">;

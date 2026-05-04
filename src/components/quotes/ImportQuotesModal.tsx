@@ -97,6 +97,7 @@ function parseJson(raw: unknown): { rows: ParsedRow[]; errors: ParseError[] } {
         anime: (obj.anime as string).trim(),
         categories,
         animeSlug,
+        size: null,
       },
       warnings,
     });

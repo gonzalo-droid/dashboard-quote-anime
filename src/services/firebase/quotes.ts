@@ -9,7 +9,7 @@ import {
   DataSnapshot,
 } from "firebase/database";
 import { getDb } from "./config";
-import { Quote, QuoteFormData } from "@/types";
+import { Quote, QuoteFormData, QuoteSize } from "@/types";
 
 const QUOTES_PATH = "quotes";
 
@@ -35,6 +35,9 @@ function snapshotToQuotes(snapshot: DataSnapshot): Quote[] {
         ? (raw.categories as Quote["categories"])
         : null,
       animeSlug: raw.animeSlug ? (raw.animeSlug as string) : null,
+      size: (["short", "medium", "long"] as QuoteSize[]).includes(raw.size as QuoteSize)
+        ? (raw.size as QuoteSize)
+        : null,
     };
   });
 }

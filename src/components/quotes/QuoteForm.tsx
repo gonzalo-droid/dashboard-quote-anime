@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, FormEvent } from "react";
-import { Quote, QuoteFormData, Category, AnimeImagesMap } from "@/types";
+import { Quote, QuoteFormData, Category, AnimeImagesMap, QuoteSize } from "@/types";
 import { Input, Textarea } from "@/components/ui/Input";
 import { Button } from "@/components/ui/Button";
 import { CategorySelector } from "./CategorySelector";
@@ -30,7 +30,14 @@ const EMPTY_FORM: QuoteFormData = {
   quote: "",
   categories: null,
   animeSlug: null,
+  size: null,
 };
+
+const SIZE_OPTIONS: { value: QuoteSize; label: string; hint: string }[] = [
+  { value: "short", label: "Short", hint: "Frase corta — ideal para lock screen compacto" },
+  { value: "medium", label: "Medium", hint: "Frase mediana" },
+  { value: "long", label: "Long", hint: "Frase larga — puede no caber en widget pequeño" },
+];
 
 export function QuoteForm({ initialData, imagenesMap, onSubmit, onCancel }: QuoteFormProps) {
   const [form, setForm] = useState<QuoteFormData>(
@@ -41,6 +48,7 @@ export function QuoteForm({ initialData, imagenesMap, onSubmit, onCancel }: Quot
           quote: initialData.quote,
           categories: initialData.categories,
           animeSlug: initialData.animeSlug,
+          size: initialData.size,
         }
       : EMPTY_FORM
   );
@@ -91,6 +99,7 @@ export function QuoteForm({ initialData, imagenesMap, onSubmit, onCancel }: Quot
         quote: form.quote.trim(),
         categories: form.categories && form.categories.length > 0 ? form.categories : null,
         animeSlug: form.animeSlug?.trim() || null,
+        size: form.size ?? null,
       });
     } finally {
       setLoading(false);
@@ -198,6 +207,33 @@ export function QuoteForm({ initialData, imagenesMap, onSubmit, onCancel }: Quot
             </div>
           </div>
         )}
+      </div>
+
+      {/* Size selector */}
+      <div className="flex flex-col gap-2">
+        <span className="text-sm font-medium text-gray-300">Tamaño</span>
+        <div className="flex gap-2">
+          {SIZE_OPTIONS.map((opt) => (
+            <button
+              key={opt.value}
+              type="button"
+              title={opt.hint}
+              onClick={() => setField("size", form.size === opt.value ? null : opt.value)}
+              className={`flex-1 py-2 rounded-lg border text-sm font-medium transition-colors ${
+                form.size === opt.value
+                  ? "border-indigo-500 bg-indigo-500/20 text-indigo-300"
+                  : "border-gray-700 bg-gray-800 text-gray-400 hover:border-gray-500 hover:text-gray-200"
+              }`}
+            >
+              {opt.label}
+            </button>
+          ))}
+        </div>
+        <p className="text-xs text-gray-500">
+          {form.size
+            ? SIZE_OPTIONS.find((o) => o.value === form.size)?.hint
+            : "Opcional — define cómo se mostrará en el widget de lock screen."}
+        </p>
       </div>
 
       <div className="flex justify-end gap-3 pt-2 border-t border-gray-800">
