@@ -1,7 +1,7 @@
 "use client";
 
 import { Category } from "@/types";
-import { CATEGORIES, CATEGORY_COLORS, STRONG_EMOTIONS, MAX_CATEGORIES, MIN_CATEGORIES } from "@/lib/categories";
+import { CATEGORIES, CATEGORY_COLORS, MAX_CATEGORIES, MIN_CATEGORIES } from "@/lib/categories";
 import { cn } from "@/lib/utils";
 
 interface CategorySelectorProps {
@@ -34,7 +34,6 @@ export function CategorySelector({ selected, onChange, error }: CategorySelector
         {CATEGORIES.map((cat) => {
           const isSelected = selected.includes(cat);
           const colors = CATEGORY_COLORS[cat];
-          const isStrong = STRONG_EMOTIONS.includes(cat);
           const isDisabled = !isSelected && isAtMax;
 
           return (
@@ -52,24 +51,11 @@ export function CategorySelector({ selected, onChange, error }: CategorySelector
                 isDisabled && "opacity-40 cursor-not-allowed"
               )}
             >
-              {isStrong && (
-                <span
-                  className={cn(
-                    "w-1.5 h-1.5 rounded-full",
-                    isSelected ? colors.text.replace("text-", "bg-") : "bg-gray-600"
-                  )}
-                />
-              )}
               {cat}
             </button>
           );
         })}
       </div>
-
-      <p className="text-xs text-gray-600">
-        Emociones fuertes (obligatoria al menos una):{" "}
-        <span className="text-gray-500">{STRONG_EMOTIONS.join(", ")}</span>
-      </p>
 
       {error && <p className="text-xs text-red-400">{error}</p>}
     </div>

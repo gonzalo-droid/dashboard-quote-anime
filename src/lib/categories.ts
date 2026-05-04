@@ -13,14 +13,7 @@ export const CATEGORIES: Category[] = [
   "orgullo",
 ];
 
-export const STRONG_EMOTIONS: Category[] = [
-  "motivación",
-  "lucha",
-  "tristeza",
-  "amor",
-];
-
-export const MIN_CATEGORIES = 2;
+export const MIN_CATEGORIES = 1;
 export const MAX_CATEGORIES = 4;
 
 export const CATEGORY_COLORS: Record<Category, { bg: string; text: string; border: string }> = {
@@ -46,10 +39,6 @@ export function validateCategories(categories: Category[]): string | null {
   }
   if (categories.length > MAX_CATEGORIES) {
     return `Máximo ${MAX_CATEGORIES} categorías permitidas.`;
-  }
-  const hasStrong = categories.some((c) => STRONG_EMOTIONS.includes(c));
-  if (!hasStrong) {
-    return "Debe incluir al menos una emoción fuerte: motivación, lucha, tristeza o amor.";
   }
   const invalid = categories.filter((c) => !isValidCategory(c));
   if (invalid.length > 0) {
