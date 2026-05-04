@@ -1,6 +1,6 @@
 "use client";
 
-import { Category } from "@/types";
+import { Category, QuoteSize } from "@/types";
 import { QuoteFilters as FiltersType } from "@/types";
 import { Input } from "@/components/ui/Input";
 import { Button } from "@/components/ui/Button";
@@ -10,6 +10,12 @@ import { cn } from "@/lib/utils";
 import { Search, Filter, X, ChevronDown } from "lucide-react";
 import { useState } from "react";
 
+const SIZE_OPTIONS: { value: QuoteSize; label: string }[] = [
+  { value: "short", label: "Short" },
+  { value: "medium", label: "Medium" },
+  { value: "long", label: "Long" },
+];
+
 interface QuoteFiltersProps {
   filters: FiltersType;
   animeOptions: string[];
@@ -17,6 +23,7 @@ interface QuoteFiltersProps {
   onSearchChange: (v: string) => void;
   onAnimeChange: (v: string) => void;
   onToggleCategory: (c: Category) => void;
+  onSizeChange: (v: QuoteSize | null) => void;
   onClear: () => void;
 }
 
@@ -27,6 +34,7 @@ export function QuoteFilters({
   onSearchChange,
   onAnimeChange,
   onToggleCategory,
+  onSizeChange,
   onClear,
 }: QuoteFiltersProps) {
   const [showCategories, setShowCategories] = useState(false);
@@ -63,6 +71,22 @@ export function QuoteFilters({
             <option value="">Todos los animes</option>
             {animeOptions.map((a) => (
               <option key={a} value={a}>{a}</option>
+            ))}
+          </select>
+        </div>
+
+        {/* Size select */}
+        <div className="min-w-44">
+          <select
+            value={filters.size ?? ""}
+            onChange={(e) => onSizeChange((e.target.value as QuoteSize) || null)}
+            className="w-full rounded-lg bg-gray-800 border border-gray-700 text-sm text-gray-100 px-3 py-2
+              focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent
+              hover:border-gray-600 transition-all"
+          >
+            <option value="">Todos los tamaños</option>
+            {SIZE_OPTIONS.map(({ value, label }) => (
+              <option key={value} value={value}>{label}</option>
             ))}
           </select>
         </div>

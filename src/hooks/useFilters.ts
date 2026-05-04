@@ -1,13 +1,14 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { Quote, QuoteFilters, SortConfig, Category } from "@/types";
+import { Quote, QuoteFilters, QuoteSize, SortConfig, Category } from "@/types";
 import { filterQuotes, sortQuotes } from "@/lib/utils";
 
 const DEFAULT_FILTERS: QuoteFilters = {
   search: "",
   anime: "",
   categories: [],
+  size: null,
 };
 
 const DEFAULT_SORT: SortConfig = {
@@ -22,6 +23,7 @@ interface UseFiltersReturn {
   setSearch: (v: string) => void;
   setAnime: (v: string) => void;
   toggleCategory: (c: Category) => void;
+  setSize: (v: QuoteSize | null) => void;
   setSort: (field: SortConfig["field"]) => void;
   clearFilters: () => void;
   activeFilterCount: number;
@@ -40,6 +42,7 @@ export function useFilters(quotes: Quote[]): UseFiltersReturn {
     let count = 0;
     if (filters.search) count++;
     if (filters.anime) count++;
+    if (filters.size) count++;
     count += filters.categories.length;
     return count;
   }, [filters]);
@@ -50,6 +53,10 @@ export function useFilters(quotes: Quote[]): UseFiltersReturn {
 
   function setAnime(v: string) {
     setFilters((f) => ({ ...f, anime: v }));
+  }
+
+  function setSize(v: QuoteSize | null) {
+    setFilters((f) => ({ ...f, size: v }));
   }
 
   function toggleCategory(c: Category) {
@@ -80,6 +87,7 @@ export function useFilters(quotes: Quote[]): UseFiltersReturn {
     setSearch,
     setAnime,
     toggleCategory,
+    setSize,
     setSort: handleSetSort,
     clearFilters,
     activeFilterCount,

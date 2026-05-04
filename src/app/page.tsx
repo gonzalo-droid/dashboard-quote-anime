@@ -34,7 +34,7 @@ export default function DashboardPage() {
   const { quotes, loading: quotesLoading, error: quotesError, create, update, remove } = useQuotes();
   const { imagenesMap, loading: imagenesLoading, error: imagenesError, addUrl, removeUrl, createAnime, deleteAnime } = useImagenes();
 
-  const { filters, sort, filteredQuotes, setSearch, setAnime, toggleCategory, setSort, clearFilters, activeFilterCount } =
+  const { filters, sort, filteredQuotes, setSearch, setAnime, toggleCategory, setSize, setSort, clearFilters, activeFilterCount } =
     useFilters(quotes);
   const { page, pageSize, total, totalPages, paginated, pageSizeOptions, setPage, setPageSize } =
     usePagination(filteredQuotes);
@@ -127,6 +127,7 @@ export default function DashboardPage() {
                   onSearchChange={setSearch}
                   onAnimeChange={setAnime}
                   onToggleCategory={toggleCategory}
+                  onSizeChange={setSize}
                   onClear={clearFilters}
                 />
               </div>

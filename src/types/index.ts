@@ -28,6 +28,7 @@ export interface QuoteFilters {
   search: string;
   anime: string;
   categories: Category[];
+  size: QuoteSize | null;
 }
 
 export type SortField = "anime" | "author" | "quote";

@@ -43,6 +43,10 @@ export function filterQuotes(quotes: Quote[], filters: QuoteFilters): Quote[] {
       if (!hasAll) return false;
     }
 
+    if (filters.size) {
+      if (q.size !== filters.size) return false;
+    }
+
     return true;
   });
 }
