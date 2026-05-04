@@ -1,0 +1,702 @@
+[
+  {
+    "quote": "No tienes enemigos. Nadie tiene enemigos. No hay nadie en este mundo al que debas hacerle daño.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thors",
+    "categories": ["reflexión", "esperanza"]
+  },
+  {
+    "quote": "No tienes enemigos. Nadie en este mundo merece ser lastimado.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thors",
+    "categories": ["reflexión", "esperanza"]
+  },
+  {
+    "quote": "Un verdadero guerrero no necesita una espada.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thors",
+    "categories": ["reflexión", "lucha"]
+  },
+  {
+    "quote": "Debo apoyarme en una espada porque aún no soy un maestro. Un verdadero guerrero no la necesita.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thors",
+    "categories": ["reflexión", "lucha", "orgullo"]
+  },
+  {
+    "quote": "Ha llegado el momento de asumir la responsabilidad de lo que he hecho.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thors",
+    "categories": ["sacrificio", "reflexión"]
+  },
+  {
+    "quote": "Al oeste, cruzando el gran mar, hay un lugar llamado Vinland. Es cálido y fértil. Lejos de la guerra y la esclavitud. Allí podrás vivir sin dolor.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thors",
+    "categories": ["esperanza", "reflexión"]
+  },
+  {
+    "quote": "Todo ser humano es esclavo de algo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["reflexión"]
+  },
+  {
+    "quote": "El que es esclavo del dinero empuña un látigo y se hace pasar por el amo. Él solo no se da cuenta. Todo ser humano es esclavo de algo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["reflexión", "tristeza"]
+  },
+  {
+    "quote": "En el campo de batalla, los débiles mueren primero. Como tú.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["lucha", "reflexión"]
+  },
+  {
+    "quote": "Una pelea que no puedes ganar se convierte en una obsesión.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["lucha", "reflexión"]
+  },
+  {
+    "quote": "Eres joven. El tiempo está de tu lado. Crecerás y yo envejeceré. Algún día me vencerás.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["reflexión", "esperanza"]
+  },
+  {
+    "quote": "Hasta el hombre más fuerte debe morir.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["reflexión", "tristeza"]
+  },
+  {
+    "quote": "¿Pensaste alguna vez en qué ibas a vivir después de que yo muriera, Thorfinn?",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["reflexión", "tristeza", "soledad"]
+  },
+  {
+    "quote": "No te aferres a estas pendejadas toda tu vida. Tienes que seguir adelante, ir más lejos.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["motivación", "esperanza"]
+  },
+  {
+    "quote": "Eres el hijo de Thors. Ve más allá del mundo que él alcanzó a ver. Esa es tu verdadera batalla.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["motivación", "lucha", "orgullo"]
+  },
+  {
+    "quote": "Sé un verdadero guerrero, hijo de Thors.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["lucha", "orgullo"]
+  },
+  {
+    "quote": "Intenta lograr algo grande en el campo de batalla. Eres un vikingo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["motivación", "lucha", "orgullo"]
+  },
+  {
+    "quote": "Ese es solo un apodo. Mi verdadero nombre, el que me dio mi madre, es Lucius Artorius Castus. Y yo soy el legítimo rey de Britania.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["orgullo", "reflexión"]
+  },
+  {
+    "quote": "Thorfinn, muchacho... siempre fuiste lo más cercano a un hijo que tuve. Lástima que nunca te lo dije.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["tristeza", "amor"]
+  },
+  {
+    "quote": "Artorius... muero llamando tu nombre, no el mío.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["sacrificio", "tristeza", "orgullo"]
+  },
+  {
+    "quote": "El mundo, la creación divina de Dios, está tan lleno de amor... y sin embargo no hay amor en el corazón de los hombres.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["tristeza", "reflexión"]
+  },
+  {
+    "quote": "No hay amor en el corazón de los hombres.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["tristeza", "soledad"]
+  },
+  {
+    "quote": "¿Dónde en este mundo se puede encontrar a un hombre cuerdo? Todos somos iguales. Ninguno entiende lo que significa amar a todos.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["reflexión", "tristeza"]
+  },
+  {
+    "quote": "Me convertí en rey para que ningún niño vuelva a congelarse afuera mientras los nobles festejan. Ese es mi juramento.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["sacrificio", "esperanza", "motivación"]
+  },
+  {
+    "quote": "Guerrero miserable. Tú eres el más alejado del amor. ¿No hay manera de acabar con tu sufrimiento que no sea la muerte?",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["tristeza", "soledad", "reflexión"]
+  },
+  {
+    "quote": "¡Miren! Con mi poder doblaré las olas a mi voluntad... y aun así no puedo calmar ni las más suaves. Tal es mi poder.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["reflexión", "orgullo"]
+  },
+  {
+    "quote": "Así que los vikingos son capaces de producir a alguien como tú. Eres un hombre hermoso.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["reflexión", "esperanza"]
+  },
+  {
+    "quote": "La verdadera batalla no es contra otros, sino contra la oscuridad dentro de uno mismo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["lucha", "reflexión"]
+  },
+  {
+    "quote": "Dios todopoderoso... ya no busco tu salvación.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["reflexión", "tristeza", "soledad"]
+  },
+  {
+    "quote": "¿No te aburre estar siempre del lado ganador?",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorkell",
+    "categories": ["lucha", "orgullo"]
+  },
+  {
+    "quote": "No soy el títere de nadie. Peleo cuando quiero pelear. Muero cuando quiero morir.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorkell",
+    "categories": ["lucha", "orgullo"]
+  },
+  {
+    "quote": "Peleo cuando quiero pelear. Muero cuando quiero morir. Así es el camino vikingo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorkell",
+    "categories": ["lucha", "orgullo"]
+  },
+  {
+    "quote": "Lo que importa para un guerrero es el alma... y dónde descansa.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorkell",
+    "categories": ["reflexión", "lucha"]
+  },
+  {
+    "quote": "Solo los que viven y mueren con honor en batalla cruzarán el Bifrost y vivirán en el Valhalla.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorkell",
+    "categories": ["lucha", "orgullo", "sacrificio"]
+  },
+  {
+    "quote": "Las Valquirias buscan las almas de los grandes guerreros. Solo los héroes dignos cruzarán el Bifrost.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorkell",
+    "categories": ["lucha", "orgullo"]
+  },
+  {
+    "quote": "El amor le da valor a todo en el mundo. Sin amor, el oro, la plata y todo lo demás no vale nada.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Willibald",
+    "categories": ["amor", "reflexión"]
+  },
+  {
+    "quote": "Sin amor, el oro y la plata no valen nada.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Willibald",
+    "categories": ["amor", "reflexión"]
+  },
+  {
+    "quote": "No todos los guerreros luchan en el campo de batalla con una espada. Un marinero gana la vida batallando contra el mar.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Leif Erikson",
+    "categories": ["lucha", "reflexión", "motivación"]
+  },
+  {
+    "quote": "Vinland está al oeste. Es cálido allá. Nada necesita tomarse por la fuerza, porque hay suficiente para todos.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Leif Erikson",
+    "categories": ["esperanza", "reflexión"]
+  },
+  {
+    "quote": "Si estás vacío, puedes llenarte de cualquier cosa. Es mejor estar vacío si quieres renacer.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Sverkel",
+    "categories": ["esperanza", "reflexión", "motivación"]
+  },
+  {
+    "quote": "Si estás vacío, puedes meter cualquier cosa adentro.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Sverkel",
+    "categories": ["esperanza", "reflexión"]
+  },
+  {
+    "quote": "Si mueren, ya fue. Llorar por eso no te llena el estómago.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Ylva",
+    "categories": ["reflexión", "tristeza"]
+  },
+  {
+    "quote": "He matado a muchos hombres. Nunca volveré a tomar un arma.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["reflexión", "sacrificio", "esperanza"]
+  },
+  {
+    "quote": "No tengo enemigos. Ahora entiendo lo que mi padre quería decir.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["reflexión", "esperanza"]
+  },
+  {
+    "quote": "Aunque me golpeen, aunque me maten, no voy a devolver el golpe. Es la única manera de romper el ciclo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["reflexión", "sacrificio", "esperanza"]
+  },
+  {
+    "quote": "Aunque me maten, no voy a devolver el golpe. Es la única manera de romper el ciclo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["reflexión", "sacrificio"]
+  },
+  {
+    "quote": "Quiero ir a Vinland. Una tierra donde nadie tenga que pelear.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["esperanza", "motivación"]
+  },
+  {
+    "quote": "Padre... finalmente me he convertido en tu hijo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["tristeza", "esperanza", "amor"]
+  },
+  {
+    "quote": "Mamá... lo siento por todo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["tristeza", "amor"]
+  },
+  {
+    "quote": "¿Por qué tenemos que temer a la muerte? ¿Vivimos solo porque no queremos morir?",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["tristeza", "soledad", "reflexión"]
+  },
+  {
+    "quote": "Pronto lograré algo que valga la pena.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["motivación", "orgullo"]
+  },
+  {
+    "quote": "No voy a vivir de la misma manera dos veces. No me voy a quedar atascado en el pasado.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["motivación", "esperanza"]
+  },
+  {
+    "quote": "No me voy a quedar atascado en el pasado.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["motivación", "esperanza"]
+  },
+  {
+    "quote": "He matado demasiada gente. Cargué eso conmigo toda la vida y nunca llegué a ser mejor.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["tristeza", "reflexión", "soledad"]
+  },
+  {
+    "quote": "Quiero construir una tierra donde no haya esclavos, ni guerras, ni miedo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["esperanza", "motivación", "sacrificio"]
+  },
+  {
+    "quote": "¿Qué es un verdadero guerrero? ¿Qué es un guerrero que solo sabe matar?",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["reflexión", "lucha"]
+  },
+  {
+    "quote": "Quiero darle a Arnheid una respuesta satisfactoria. Quiero paz y salvación en este mundo mortal. Y si algo así no existe, lo crearé.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["esperanza", "motivación", "sacrificio"]
+  },
+  {
+    "quote": "Si lo creo y no existe, lo crearé yo mismo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["motivación", "esperanza"]
+  },
+  {
+    "quote": "Matar a Ketil no va a traer de vuelta a Arnheid. El odio solo engendra más odio. Es el ciclo que convierte este mundo en un infierno.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["reflexión", "tristeza", "sacrificio"]
+  },
+  {
+    "quote": "El odio solo engendra más odio.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["reflexión", "tristeza"]
+  },
+  {
+    "quote": "La venganza es una maldición. Lo viví en carne propia.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["reflexión", "tristeza", "soledad"]
+  },
+  {
+    "quote": "Para Arnheid, la muerte no fue un abismo sino una salvación misericordiosa. Quiero crear algo que supere incluso eso.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["esperanza", "sacrificio", "amor"]
+  },
+  {
+    "quote": "Iremos a Vinland. Por Arnheid.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["esperanza", "amor", "sacrificio"]
+  },
+  {
+    "quote": "¡Son prácticamente medio esclavos y aun así nos tratan como basura para no sentirse ellos en el fondo!",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Einar",
+    "categories": ["tristeza", "reflexión"]
+  },
+  {
+    "quote": "Te amo, Arnheid.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Einar",
+    "categories": ["amor", "tristeza"]
+  },
+  {
+    "quote": "No eres solo responsable de tu propia vida. Todavía tienes que traer a tu hijo al mundo y criarlo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Einar",
+    "categories": ["amor", "esperanza", "sacrificio"]
+  },
+  {
+    "quote": "La fuerza es justicia. Y el mundo sirve a los hombres más poderosos que tú, Ketil.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Soldado de Ketil",
+    "categories": ["lucha", "reflexión"]
+  },
+  {
+    "quote": "La fuerza es justicia.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorgil",
+    "categories": ["lucha", "orgullo"]
+  },
+  {
+    "quote": "Nadie esperaba que un gran guerrero como yo fuera en realidad un mentiroso.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Ketil",
+    "categories": ["tristeza", "reflexión"]
+  },
+  {
+    "quote": "No mueras sin hacerte responsable de tus propios hombres.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Snake",
+    "categories": ["sacrificio", "lucha", "orgullo"]
+  },
+  {
+    "quote": "Eso fue lo que me di cuenta: no es cuestión de vida o muerte de la carne. Lo que importa para un guerrero es el alma.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorkell",
+    "categories": ["reflexión", "lucha"]
+  },
+  {
+    "quote": "Bjorn... tú eras mi único amigo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["tristeza", "amistad", "amor"]
+  },
+  {
+    "quote": "Todo lo que quería era ser tu amigo, Askeladd.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Bjorn",
+    "categories": ["tristeza", "amistad"]
+  },
+  {
+    "quote": "Ragnar... eras el único que de verdad me amaba y me respetaba.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["tristeza", "amor", "soledad"]
+  },
+  {
+    "quote": "No mueras todavía. No te voy a perdonar si mueres sin asumir la responsabilidad.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Snake",
+    "categories": ["lucha", "reflexión"]
+  },
+  {
+    "quote": "Son todos unos locos. Enloquecidos por la batalla. Van a morir todos.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Ragnar",
+    "categories": ["tristeza", "reflexión"]
+  },
+  {
+    "quote": "¿Cómo peleaste... y cómo moriste? Eso es lo que importa. Entre más fuerte el enemigo, mejor.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorkell",
+    "categories": ["lucha", "orgullo"]
+  },
+  {
+    "quote": "¿Qué dice usted, fraile? ¿Quién es más grande, su Jesús o nuestros dioses?",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorkell",
+    "categories": ["reflexión"]
+  },
+  {
+    "quote": "...El que inventó el licor.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Willibald",
+    "categories": ["reflexión"]
+  },
+  {
+    "quote": "Quería criar a Hjalti para que fuera un buen padre. Eso era todo lo que quería.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Gardar",
+    "categories": ["amor", "tristeza"]
+  },
+  {
+    "quote": "Mi bebé ya cruzó al otro lado y me está esperando. No puedo hacerlo esperar mucho más.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Arnheid",
+    "categories": ["tristeza", "amor"]
+  },
+  {
+    "quote": "¿De qué sirve seguir viviendo cuando los que amaba ya se fueron y vivir duele tanto?",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Arnheid",
+    "categories": ["tristeza", "soledad"]
+  },
+  {
+    "quote": "Fue una criada de Ketil la que me trajo aquí. Ella es amiga de Thorfinn. No podía dejarla atrás.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Leif Erikson",
+    "categories": ["amistad", "sacrificio"]
+  },
+  {
+    "quote": "Que los que buscan la muerte la encuentren.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["lucha", "reflexión"]
+  },
+  {
+    "quote": "El odio no termina aunque mates a tu enemigo. Solo engendra más odio y le roba la vida a la gente.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["reflexión", "tristeza"]
+  },
+  {
+    "quote": "Sigue el camino de tu corazón, hijo mío.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Leif Erikson",
+    "categories": ["motivación", "esperanza", "amor"]
+  },
+  {
+    "quote": "Mi madre era galesa. Y esa sangre pesa más que cualquier otra en mí.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["reflexión", "orgullo"]
+  },
+  {
+    "quote": "Odio a los daneses. Siempre los he odiado.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["orgullo", "tristeza"]
+  },
+  {
+    "quote": "Lo que no sé sobre él supera con creces lo que sé. Lo único que tengo claro es que es un líder inteligente y afortunado.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Bjorn",
+    "categories": ["reflexión", "amistad"]
+  },
+  {
+    "quote": "La paz no es algo con lo que te tropiezas. Es algo que construyes con tus propias manos.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["esperanza", "motivación", "reflexión"]
+  },
+  {
+    "quote": "Construiré un paraíso en la tierra. Lo haré por la fuerza, porque es el único idioma que este mundo entiende.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["motivación", "lucha", "reflexión"]
+  },
+  {
+    "quote": "Dios no es amor. El hombre, solo en la tierra, es la única fuente de amor. Esa es la carga... y la gloria.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["reflexión", "amor"]
+  },
+  {
+    "quote": "Viví por la espada y moriré por ella. Pero la causa... esa sí la elijo yo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["sacrificio", "orgullo", "reflexión"]
+  },
+  {
+    "quote": "La causa la elijo yo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Askeladd",
+    "categories": ["orgullo", "reflexión"]
+  },
+  {
+    "quote": "Tanto el hombre más fuerte como el más débil terminarán en el mismo lugar.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thors",
+    "categories": ["reflexión", "tristeza"]
+  },
+  {
+    "quote": "No hay esclavos en Vinland. Allá hay suficiente para todos.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["esperanza"]
+  },
+  {
+    "quote": "Aquel que pierde algo valioso para obtener conocimiento... pierde lo más importante. Y nunca podrá recuperarlo mientras viva.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Canuto",
+    "categories": ["tristeza", "reflexión", "soledad"]
+  },
+  {
+    "quote": "Levántate.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["motivación", "esperanza"]
+  },
+  {
+    "quote": "Vamos a Vinland, Einar. Lo prometimos.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Thorfinn",
+    "categories": ["esperanza", "amistad", "motivación"]
+  },
+  {
+    "quote": "El hombre que busca pelea muere joven. El que busca paz muere viejo.",
+    "anime": "Vinland Saga",
+    "animeSlug": "vinland-saga",
+    "author": "Sverkel",
+    "categories": ["reflexión", "esperanza"]
+  }
+]
