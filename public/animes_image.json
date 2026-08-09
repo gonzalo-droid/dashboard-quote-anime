@@ -1,66 +1,106 @@
 {
   "assassination-classroom": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomade lngacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/assassination_classroom_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/assassination_classroom_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/assassination_classroom_03.webp"
   ],
   "attack-on-titan": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/attack_on_titan_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/attack_on_titan_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/attack_on_titan_03.webp"
+  ],
+  "black-clover": [
+    "https://res.cloudinary.com/nekomangacix/image/upload/black_clover_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/black_clover_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/black_clover_03.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/black_clover_04.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/black_clover_05.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/black_clover_06.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/black_clover_07.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/black_clover_08.webp"
   ],
   "bleach": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/bleach_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/bleach_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/bleach_03.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/bleach_04.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/bleach_05.webp"
   ],
   "code-geass": [
-     "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/code_geass_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/code_geass_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/code_geass_03.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/code_geass_04.webp"
   ],
   "dragon-ball": [
-      "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/dragon_ball_03.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/dragon_ball_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/dragon_ball_02.webp"
   ],
   "fairy-tail": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
-  ],
-  "fatestay-night": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/fairy_tail_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/fairy_tail_01.webp"
   ],
   "fullmetal-alchemist": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/v1775722615/fullmetal_alchemist_03.webp"
   ],
   "haikyuu": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/haikyuu_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/haikyuu_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/haikyuu_03.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/haikyuu_04.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/haikyuu_05.webp"
   ],
   "hunter-x-hunter": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/hunter_x_hunter_03.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/hunter_x_hunter_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/hunter_x_hunter_02.webp"
+  ],
+  "jujutsu-kaisen": [
+    "https://res.cloudinary.com/nekomangacix/image/upload/jujutsu_kaisen_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/jujutsu_kaisen_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/jujutsu_kaisen_03.webp"
   ],
   "my-hero-academia": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/my_hero_academia_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/my_hero_academia_03.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/my_hero_academia_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/my_hero_academia_04.webp"
   ],
   "naruto": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/naruto_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/naruto_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/naruto_03.webp"
   ],
   "no-game-no-life": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/no_game_no_life_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/no_game_no_life_02.webp"
   ],
   "one-piece": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/one_piece_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/one_piece_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/one_piece_03.webp"
   ],
   "rurouni-kenshin": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/rurouni_kenshin_01.webp"
   ],
   "sword-art-online": [
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_01.png",
-    "https://res.cloudinary.com/nekomangacix/image/upload/fullmetal_alchemist_02.png"
+    "https://res.cloudinary.com/nekomangacix/image/upload/sword_art_online_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/sword_art_online_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/sword_art_online_03.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/sword_art_online_04.webp"
+  ],
+  "vinland-saga": [
+    "https://res.cloudinary.com/nekomangacix/image/upload/vinland_saga_02.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/vinland_saga_03.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/vinland_saga_01.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/vinland_saga_04.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/vinland_saga_05.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/vinland_saga_06.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/vinland_saga_07.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/vinland_saga_08.webp",
+    "https://res.cloudinary.com/nekomangacix/image/upload/vinland_saga_09.webp"
   ]
 }
